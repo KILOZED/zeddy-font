@@ -2,6 +2,10 @@
 
 A pixel-exact font based on the ZX81 character set.
 
+**[Download the fonts as a zip file](https://github.com/KILOZED/zeddy-font/releases/latest/download/zeddy-font.zip)**.
+You do not need Git. Unzip the file, then open `Zeddy.ttf` and `ZeddyInverse.ttf`
+to install them. If an app is already open, restart it to see the new fonts.
+
 ![Zeddy and Zeddy Inverse](preview.png)
 
 The ZX81 fonts that I have encountered online (probably not all of them) push
