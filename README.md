@@ -34,6 +34,7 @@ of exactly 1:
     16px/1 "Zeddy",
     monospace;
   white-space: pre;
+  -webkit-font-smoothing: antialiased; /* sharp edges on macOS */
 }
 ```
 
@@ -72,7 +73,7 @@ python3 tools/extract.py zx81.rom | diff - glyphs/zx81.txt
 
 ## License
 
-- Font files and glyph data: [SIL Open Font License 1.1](OFL.txt)
+- Font files and glyph data: [SIL Open Font License 1.1](LICENSE.txt)
 - Scripts: [MIT](LICENSE-MIT.txt)
 
 I made this repository with Claude Code, using the ZX81 ROM in the public

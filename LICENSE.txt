@@ -1,6 +1,4 @@
-Font files Copyright 2026 Code Surfer LLC.
-Glyph shapes derived from the Sinclair ZX81 character set (1981); no claim is
-made to the original designs.
+Copyright 2026 Code Surfer LLC
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
