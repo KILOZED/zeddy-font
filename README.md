@@ -79,5 +79,6 @@ I made this repository with Claude Code, using the ZX81 ROM in the public
 [Toysoft/ZX-81-ROMS](https://github.com/Toysoft/ZX-81-ROMS) repository as the
 source of the glyph shapes. I hope it will be a free, open source resource for
 other retro-computing enthusiasts. If you see any licensing or legal issue with
-its contents, please let me know immediately by opening an issue. This repository
-contains no ROM code and is not affiliated with Sinclair or its successors.
+its contents, please let me know immediately by opening an issue or emailing
+<kilozed@codesurfer.dev>. This repository contains no ROM code and is not
+affiliated with Sinclair or its successors.
