@@ -47,6 +47,11 @@ of exactly 1:
   $00–$3F and $80–$BF. For example, `K` ($30) is U+E030 and the inverse `K`
   cursor ($B0) is U+E0B0.
 
+Curly double quotes (`“` and `”`) also show the ZX81 `"`, because many word
+processors insert them as you type. They are still curly in the text itself, so
+turn off smart quotes when you type a BASIC listing that you want to copy into an
+emulator.
+
 Characters that the ZX81 did not have, such as `!`, `'`, `%` and `@`, are left
 out. Most software will show them in a fallback font.
 

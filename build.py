@@ -60,6 +60,7 @@ def character_map(lowercase_inverse):
     cmap.update({u: c for c, u in GRAPHICS.items()})
     cmap.update({ord(ch): 0x0B + i for i, ch in enumerate(TEXT)})
     cmap[0x00A0] = 0x00
+    cmap[0x201C] = cmap[0x201D] = 0x0B  # curly quotes, as typed by word processors
     for i in range(26):
         cmap[ord("a") + i] = 0x26 + i + (0x80 if lowercase_inverse else 0)
     return dict(sorted(cmap.items()))
